@@ -1,29 +1,13 @@
-# Monitor Switch
+# Display Panel
 
-Cycles one active display at a time through this permanent rotation:
+Open `Toggle-Monitor.cmd`. Select any connected combination of the Dell U2312HM,
+Sony TV, and Dell P2720DC. Pick the main screen and choose **Apply**. Confirm within
+20 seconds to keep the change. Select **Refresh** after reconnecting a display.
 
-1. Dell U2312HM
-2. Sony TV
-3. Dell P2720DC
+To preserve your physical layout, extend all three screens and arrange them in
+**Windows Display settings**, then select **Save arrangement** in the panel. The
+panel uses those positions for the full layout and closes gaps when a screen is
+turned off. When enabling screens before an arrangement has been saved, the panel
+places them side by side.
 
-Temporarily disconnected monitors remain configured and are skipped until they
-are connected again.
-
-## Usage
-
-Double-click `Toggle-Monitor.cmd` or press `Ctrl+Alt+M` after creating a Windows
-shortcut with that hotkey.
-
-PowerShell commands:
-
-```powershell
-.\Toggle-Monitor.ps1 toggle
-.\Toggle-Monitor.ps1 list
-.\Toggle-Monitor.ps1 u2312hm
-.\Toggle-Monitor.ps1 sony
-.\Toggle-Monitor.ps1 p2720dc
-.\Toggle-Monitor.ps1 extend
-.\Toggle-Monitor.ps1 clone
-```
-
-The script uses Windows display APIs and does not require third-party software.
+Keep `Toggle-Monitor.cmd`, `Monitor-Panel.ps1`, and `DisplayConfig.cs` together.

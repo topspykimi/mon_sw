@@ -1,2 +1,3 @@
 @echo off
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Toggle-Monitor.ps1" toggle
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "%~dp0Monitor-Panel.ps1"
+if errorlevel 1 pause
